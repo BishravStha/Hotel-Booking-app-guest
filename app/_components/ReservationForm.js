@@ -5,9 +5,9 @@ import { useReservation } from './ReservationContext';
 import { createBooking } from '../_lib/actions';
 import SubmitButton from './SubmitButton';
 
-function ReservationForm({ cabin, user }) {
+function ReservationForm({ room, user }) {
   const { range, resetRange } = useReservation();
-  const { max_capacity, regular_price, discount, id } = cabin;
+  const { max_capacity, regular_price, discount, id } = room;
 
   const start_date = range.from;
   const end_date = range.to;

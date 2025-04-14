@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
 import { eachDayOfInterval } from 'date-fns';
-import { supabase } from './supabase';
+import {supabase} from './supabase'
 
 /////////////
 // GET
@@ -42,6 +42,8 @@ export const getRooms = async function () {
     .from('rooms')
     .select('id, name, max_capacity, regular_price, discount, image')
     .order('name');
+
+  console.log(data, "Data")
 
   // For testing
   // await new Promise((res) => setTimeout(res, 2000));

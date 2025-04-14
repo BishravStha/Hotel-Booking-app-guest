@@ -1,7 +1,7 @@
-import { getCabinPrice } from '@/app/_lib/data-service';
+import { getCRoomPrice } from '@/app/_lib/data-service';
 
-async function Price({ cabinId }) {
-  const { regularPrice, discount } = await getCabinPrice(cabinId);
+async function Price({ room_id }) {
+  const { regularPrice, discount } = await getCRoomPrice(room_id);
 
   return (
     <p className='mt-12 text-3xl flex gap-3 items-baseline'>
